@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (too large for GitHub, download from Kaggle)
+creditcard.csv
+
+# Generated output
+db/*.db
